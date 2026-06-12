@@ -2,6 +2,7 @@ import Card from "./componentes/Card"
 import Contador from "./componentes/Contador"
 import Hello from "./componentes/Hello"
 import ListaCards from "./componentes/ListaCards"
+import Tabela from "./componentes/Tabela"
 
 function App() {
   return (
@@ -14,6 +15,7 @@ function App() {
       </Card>
       <ListaCards></ListaCards>
       <Contador></Contador>
+      <Tabela></Tabela>
     </>
   )
 }
